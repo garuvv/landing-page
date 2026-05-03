@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruby Kiwi - Nature's Red Gem</title>
+    <meta name="description" content="Discover the premium Ruby Kiwi, perfectly balancing sweetness and nutrition. Vibrant red vitality, pure natural freshness.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">RUBY<span>KIWI</span></a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+            <div class="lang-switch">
+                <a href="index.html" class="lang-btn">KO</a>
+                <a href="en.html" class="lang-btn active">EN</a>
+            </div>
+        </div>
+        <div class="mobile-menu-btn">
+            <i data-lucide="menu"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Nature's Crafted<br><span>Red Gem</span>, Ruby Kiwi</h1>
+            <p>Unprecedented sweetness and rich nutrition. <br>We invite you to the extraordinary world of Ruby Kiwi flavor.</p>
+            <div class="cta-group">
+                <a href="#features" class="btn btn-primary">Learn More</a>
+                <a href="#story" class="btn btn-secondary">Shop Now</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="hero.png" alt="Premium Ruby Kiwi">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <h2>Why Ruby Kiwi?</h2>
+            <p>Discover 3 reasons why Ruby Kiwi is special.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="zap"></i>
+                </div>
+                <h3>Intense Sweetness</h3>
+                <p>Boasting much higher sweetness than ordinary kiwis, it delivers a deep, satisfying taste.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="heart"></i>
+                </div>
+                <h3>Rich in Anthocyanin</h3>
+                <p>The vibrant red flesh is packed with anthocyanins to support a healthy and energetic day.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <h3>100% Freshness</h3>
+                <p>Harvested with the honesty of nature, we deliver the freshest fruit straight to your table.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story" id="story">
+        <div class="story-image">
+            <img src="hero.png" alt="Ruby Kiwi Story">
+        </div>
+        <div class="story-content">
+            <h2>The Story of <br>Nature's Red Gem</h2>
+            <p>Ruby Kiwi is a rare variety globally, cultivated with meticulous care to preserve its unique color and taste.</p>
+            <p>We stick to methods that maximize the natural flavor of Ruby Kiwi by minimizing artificial intervention in the most fertile soil and clean air.</p>
+            <p>The vitality of nature felt from the first bite—that is the sincere promise we deliver through Ruby Kiwi.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section / Footer -->
+    <footer id="contact">
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Customer Center</a>
+            <a href="#">Careers</a>
+        </div>
+        <p class="copyright">&copy; 2026 RUBY KIWI Co. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Simple scroll reveal
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.background = 'rgba(2, 44, 34, 0.95)';
+                nav.style.padding = '1rem 5%';
+            } else {
+                nav.style.background = 'rgba(2, 44, 34, 0.8)';
+                nav.style.padding = '1.5rem 5%';
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
